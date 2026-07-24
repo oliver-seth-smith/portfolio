@@ -286,27 +286,27 @@
           >
             <div class="project-copy">
               <div class="project-meta">
-                <span>03</span><span>Daily data game</span
+                <span>03</span><span>Higher-or-lower data game</span
                 ><span class="project-status"><i></i> Live product</span>
               </div>
               <h3>Deathle</h3>
               <p class="project-lede">
-                A daily historical-tragedy ranking game that asks players to order five events by
-                death toll, then turns each attempt into exact-position feedback.
+                An endless higher-or-lower history game that asks whether the next event caused
+                more or fewer deaths, then reveals the answer and keeps the streak moving.
               </p>
               <div class="tag-list" aria-label="Technologies">
-                <span>JavaScript</span><span>Wikipedia API</span><span>Data validation</span
-                ><span>AWS Amplify</span><span>Accessible drag and drop</span>
+                <span>JavaScript</span><span>Wikipedia data</span><span>Quality gating</span
+                ><span>AWS Amplify</span><span>Keyboard accessible</span>
               </div>
               <details class="project-notes">
                 <summary>Product and data engineering</summary>
                 <p>
-                  Ships a checked-in, validated catalog of 1,513 Wikipedia-sourced events and a
-                  deterministic Pacific-time puzzle shared by every player. The dependency-free
-                  client supports pointer and keyboard reordering, persistent game state,
-                  duplicate-death avoidance, and spoiler-free result sharing; the data pipeline
-                  discovers structured death-toll tables while rejecting duplicates, generic
-                  topics, and misaligned records.
+                  Ships a checked-in archive of 1,466 canonical Wikipedia articles, with 869
+                  quality-verified events admitted to play. The dependency-free client builds
+                  randomized, tie-safe decks, persists personal bests, supports arrow-key
+                  guesses and reduced motion, and shares spoiler-free scores. The data pipeline
+                  resolves redirects, prefers explicit infobox or article-lead death evidence, and
+                  holds uncertain records for review instead of promoting them into the game.
                 </p>
               </details>
               <a class="text-link" href="https://deathle.com" target="_blank" rel="noreferrer">
@@ -317,24 +317,33 @@
             <div
               class="project-visual deathle-visual"
               role="img"
-              aria-label="Deathle game concept showing five historical tragedies ready to be ranked by death toll"
+              aria-label="Deathle higher-or-lower game concept comparing two historical events, with one death toll shown and higher or lower controls for the next event"
             >
               <div class="deathle-topline">
-                <span><i></i> Daily challenge</span><b>deathle.com</b>
+                <span><i></i> Higher or lower</span><b>Streak 07</b>
               </div>
               <div class="deathle-prompt">
-                <small>Rank the tragedies</small>
-                <strong>Most deaths → fewest</strong>
+                <small>Compare historical events</small>
+                <strong>Which claimed more lives?</strong>
               </div>
-              <div class="deathle-board" aria-hidden="true">
-                <div><b>1</b><span>Historical event</span><small>Hidden</small><i>↕</i></div>
-                <div><b>2</b><span>Historical event</span><small>Hidden</small><i>↕</i></div>
-                <div><b>3</b><span>Historical event</span><small>Hidden</small><i>↕</i></div>
-                <div><b>4</b><span>Historical event</span><small>Hidden</small><i>↕</i></div>
-                <div><b>5</b><span>Historical event</span><small>Hidden</small><i>↕</i></div>
+              <div class="deathle-versus" aria-hidden="true">
+                <div class="deathle-event deathle-event-known">
+                  <small>Known event</small>
+                  <span>Historical event</span>
+                  <strong>1,134 <em>deaths</em></strong>
+                </div>
+                <b class="deathle-vs">VS</b>
+                <div class="deathle-event deathle-event-next">
+                  <small>Next event</small>
+                  <span>Another event</span>
+                  <div class="deathle-choices">
+                    <i>Higher ↑</i><i>Lower ↓</i>
+                  </div>
+                </div>
               </div>
               <div class="deathle-footer">
-                <span>1,513 sourced events</span><span>4 guesses</span><span>One puzzle daily</span>
+                <span>869 playable events</span><span>Tie-safe deck</span
+                ><span>Keyboard ready</span>
               </div>
             </div>
           </article>

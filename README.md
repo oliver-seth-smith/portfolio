@@ -82,8 +82,9 @@ local site asset.
   average high and low histories across standardized 1D, 1W, 1M, 3M, and 1Y ranges, and exposes
   published four-hour buy limits. Its verified suite runs 85 automated tests across nine test
   files without presenting observed market-wide volume as guaranteed player profit.
-- `Deathle` links to the live daily game and describes its checked-in Wikipedia data pipeline,
-  deterministic puzzle selection, and accessible reordering controls.
+- `Deathle` links to the live endless higher-or-lower game and describes its 1,466-article
+  Wikipedia archive, 869-event playable quality gate, randomized tie-safe decks, and accessible
+  keyboard controls.
 - `EventReady` is clearly marked as a work in progress; its nine backend integration tests pass in
   an isolated writable test directory.
 - The remaining project summaries are based on local source and reports but do not claim public
