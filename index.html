@@ -73,8 +73,8 @@
           </h1>
           <p class="hero-intro">
             I’m Oliver—a computer science graduate who turns ambiguous problems into
-            dependable systems, from observable Kubernetes workloads to practical event
-            operations and data products.
+            dependable systems, from self-hosted infrastructure to practical data products and
+            responsive interfaces.
           </p>
           <div class="hero-actions">
             <a class="button button-primary" href="#work">
@@ -130,8 +130,8 @@
 
         <div class="proof-strip reveal" data-delay="2" aria-label="Career highlights">
           <div>
-            <strong>44</strong>
-            <span>automated checks passing</span>
+            <strong>869</strong>
+            <span>quality-gated playable events</span>
           </div>
           <div>
             <strong>3.93</strong>
@@ -152,141 +152,19 @@
             <h2 id="work-title">Built with the messy parts included.</h2>
           </div>
           <p>
-            Five source-backed case studies spanning infrastructure, event operations, data
-            products, market analysis, and machine learning—plus two builds documented in my
-            current résumé.
+            Three source-backed case studies spanning interactive data products, market analysis,
+            and machine learning—plus two builds documented in my current résumé.
           </p>
         </div>
 
-        <div class="filter-row reveal" role="group" aria-label="Filter projects">
-          <button class="filter-button is-active" type="button" data-filter="all">All work</button>
-          <button class="filter-button" type="button" data-filter="systems">Systems</button>
-          <button class="filter-button" type="button" data-filter="data">Data</button>
-          <span class="sr-only" aria-live="polite" data-filter-status></span>
-        </div>
-
-        <div class="projects-grid" data-project-grid>
-          <article class="project-card project-featured has-link reveal" data-category="systems">
-            <div class="project-copy">
-              <div class="project-meta">
-                <span>01</span>
-                <span>Platform engineering</span>
-                <span class="project-status"><i></i> Public repository</span>
-              </div>
-              <h3>OpsReady</h3>
-              <p class="project-lede">
-                A production-readiness lab that proves a small service can be built, observed,
-                secured, deployed, broken, and recovered with intention.
-              </p>
-              <ul class="project-impact" aria-label="Project outcomes">
-                <li><strong>44</strong><span>unit and HTTP tests</span></li>
-                <li><strong>3 paths</strong><span>native, Compose, Kubernetes</span></li>
-                <li><strong>0</strong><span>runtime dependencies</span></li>
-              </ul>
-              <div class="tag-list" aria-label="Technologies">
-                <span>Python</span><span>Kubernetes</span><span>Docker</span><span>Prometheus</span
-                ><span>GitHub Actions</span>
-              </div>
-              <details class="project-notes">
-                <summary>Engineering details</summary>
-                <p>
-                  Includes hardened containers, Kustomize overlays, SLO-backed alerts, a
-                  provisioned Grafana dashboard, failure-injection runbooks, SBOM creation, and
-                  a keylessly signed release workflow.
-                </p>
-              </details>
-              <a
-                class="text-link"
-                href="https://github.com/oliver-seth-smith/opsready"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Explore the repository <span aria-hidden="true">↗</span>
-              </a>
-            </div>
-
-            <div
-              class="project-visual ops-visual"
-              role="img"
-              aria-label="OpsReady status illustration showing a ready service, 44 of 44 tests passing, and a request-to-API-to-metrics pipeline"
-            >
-              <div class="terminal-bar"><span></span><span></span><span></span><b>opsready / status</b></div>
-              <div class="ops-status-row">
-                <div><span>Service state</span><strong><i></i> Ready</strong></div>
-                <div><span>Test suite</span><strong>44 / 44</strong></div>
-              </div>
-              <div class="signal-chart" aria-hidden="true">
-                <span></span><span></span><span></span><span></span><span></span><span></span
-                ><span></span><span></span><span></span><span></span><span></span><span></span>
-              </div>
-              <div class="ops-pipeline" aria-hidden="true">
-                <span>Request</span><b>→</b><span>API</span><b>→</b><span>Metrics</span>
-              </div>
-              <div class="ops-stack">
-                <span>Prometheus</span><span>Grafana</span><span>Alertmanager</span
-                ><span>Kubernetes</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card project-wide event-card reveal" data-category="systems">
-            <div class="project-copy">
-              <div class="project-meta">
-                <span>02</span><span>Event operations backend</span
-                ><span class="project-stage">Work in progress</span>
-              </div>
-              <h3>EventReady</h3>
-              <p class="project-lede">
-                A role-aware backend for equipment readiness and technical incident management,
-                turning real event-support workflows into an auditable API.
-              </p>
-              <div class="tag-list">
-                <span>FastAPI</span><span>SQLAlchemy</span><span>SQLite / PostgreSQL</span
-                ><span>Prometheus</span>
-              </div>
-              <details class="project-notes">
-                <summary>Backend foundation</summary>
-                <p>
-                  Implements secure session cookies, role-based access, asset assignment and
-                  check-in, readiness checklists, incident resolution rules, audit trails,
-                  endpoint reports, health probes, and HTTP metrics. Nine integration tests and
-                  Ruff checks pass in an isolated environment; the user interface is still in
-                  progress.
-                </p>
-              </details>
-              <p class="project-footnote">Private working project · backend verified locally</p>
-            </div>
-            <div
-              class="project-visual event-visual"
-              role="img"
-              aria-label="EventReady interface concept showing asset readiness, event checklists, incident triage, and audit history"
-            >
-              <div class="event-topline">
-                <span><i></i> EventReady</span><b>Operations overview</b>
-              </div>
-              <div class="event-panels">
-                <div><small>ASSETS</small><strong>Assigned</strong><span>Check-out tracked</span></div>
-                <div><small>EVENTS</small><strong>Ready</strong><span>Checklist enforced</span></div>
-                <div><small>INCIDENTS</small><strong>Triaged</strong><span>Resolution required</span></div>
-              </div>
-              <div class="event-activity">
-                <p><span class="event-severity high">High</span><strong>Connectivity issue</strong><small>Investigating</small></p>
-                <p><span class="event-severity low">Audit</span><strong>Equipment checked in</strong><small>Recorded</small></p>
-                <p><span class="event-severity ready">Ready</span><strong>Pre-event checklist</strong><small>Complete</small></p>
-              </div>
-              <div class="event-footer"><span>Role-aware</span><span>Auditable</span><span>Observable</span></div>
-            </div>
-          </article>
-
+        <div class="projects-grid">
           <article
-            class="project-card project-wide deathle-card has-link reveal"
+            class="project-card project-featured deathle-card has-link reveal"
             id="deathle"
-            data-category="data"
-            data-delay="1"
           >
             <div class="project-copy">
               <div class="project-meta">
-                <span>03</span><span>Higher-or-lower data game</span
+                <span>01</span><span>Higher-or-lower data game</span
                 ><span class="project-status"><i></i> Live product</span>
               </div>
               <h3>Deathle</h3>
@@ -349,9 +227,8 @@
           </article>
 
           <article
-            class="project-card market-card has-link reveal"
+            class="project-card project-wide market-card has-link reveal"
             id="ge-ledger"
-            data-category="data"
             data-delay="1"
           >
             <div
@@ -402,7 +279,7 @@
             </div>
             <div class="project-copy">
               <div class="project-meta">
-                <span>04</span><span>Market data product</span
+                <span>02</span><span>Market data product</span
                 ><span class="project-status"><i></i> Live product</span>
               </div>
               <h3>GE Ledger</h3>
@@ -425,7 +302,7 @@
                   four-hour buy limits stay visible on the opportunity board and feed the
                   capital-aware planner. The calculation applies the 2% per-item seller tax—including
                   floor rounding, the 5M gp cap, and dated exemptions—flags stale prices, preserves
-                  losses, and avoids presenting market-wide volume as guaranteed profit. Eighty-four
+                  losses, and avoids presenting market-wide volume as guaranteed profit. Eighty-five
                   automated tests across nine test files cover pricing, API and history handling,
                   caching, filtering, planner math, chart geometry, and accessible UI behavior.
                 </p>
@@ -449,7 +326,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal" data-category="data" data-delay="2">
+          <article class="project-card reveal" data-delay="2">
             <div
               class="project-visual data-visual"
               role="img"
@@ -472,7 +349,7 @@
               </p>
             </div>
             <div class="project-copy">
-              <div class="project-meta"><span>05</span><span>Machine learning · Team project</span></div>
+              <div class="project-meta"><span>03</span><span>Machine learning · Team project</span></div>
               <h3>Spotify Stream Analysis</h3>
               <p class="project-lede">
                 An R-based comparison of regression and KNN models across 900+ popular tracks to

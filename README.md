@@ -69,6 +69,7 @@ index.html
 styles.css
 script.js
 assets/
+osrs-market-watch/
 ```
 
 The site has no third-party runtime, font, analytics, or CDN dependency. External network requests
@@ -77,7 +78,6 @@ local site asset.
 
 ## Content notes
 
-- `OpsReady` links to its public repository.
 - `GE Ledger` is hosted at `/osrs-market-watch/`, links to its public repository, plots on-demand
   average high and low histories across standardized 1D, 1W, 1M, 3M, and 1Y ranges, and exposes
   published four-hour buy limits. Its verified suite runs 85 automated tests across nine test
@@ -85,8 +85,6 @@ local site asset.
 - `Deathle` links to the live endless higher-or-lower game and describes its 1,466-article
   Wikipedia archive, 869-event playable quality gate, randomized tie-safe decks, and accessible
   keyboard controls.
-- `EventReady` is clearly marked as a work in progress; its nine backend integration tests pass in
-  an isolated writable test directory.
 - The remaining project summaries are based on local source and reports but do not claim public
   links.
 - Private application logs, transcripts, reference sheets, and recommendation letters are not

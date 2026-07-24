@@ -5,9 +5,6 @@ const menuToggle = document.querySelector('[data-menu-toggle]');
 const nav = document.querySelector('[data-nav]');
 const main = document.querySelector('main');
 const footer = document.querySelector('footer');
-const filterButtons = [...document.querySelectorAll('[data-filter]')];
-const projectCards = [...document.querySelectorAll('[data-category]')];
-const filterStatus = document.querySelector('[data-filter-status]');
 let menuReturnFocus = null;
 const mobileMenuBreakpoint = 960;
 let mobileMenuActive = window.innerWidth <= mobileMenuBreakpoint;
@@ -75,31 +72,6 @@ window.addEventListener('resize', () => {
 });
 
 setMenu(false, false);
-
-filterButtons.forEach(button => {
-  button.addEventListener('click', () => {
-    const selected = button.dataset.filter;
-
-    filterButtons.forEach(candidate => {
-      const active = candidate === button;
-      candidate.classList.toggle('is-active', active);
-      candidate.setAttribute('aria-pressed', String(active));
-    });
-
-    projectCards.forEach(card => {
-      const categories = card.dataset.category.split(' ');
-      const visible = selected === 'all' || categories.includes(selected);
-      card.classList.toggle('is-hidden', !visible);
-    });
-
-    const visibleCount = projectCards.filter(card => !card.classList.contains('is-hidden')).length;
-    filterStatus.textContent = `${visibleCount} project${visibleCount === 1 ? '' : 's'} shown.`;
-  });
-});
-
-filterButtons.forEach((button, index) => {
-  button.setAttribute('aria-pressed', String(index === 0));
-});
 
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const revealItems = [...document.querySelectorAll('.reveal')];
